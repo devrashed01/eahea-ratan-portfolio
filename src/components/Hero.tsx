@@ -60,7 +60,7 @@ export function Hero() {
         >
           <p className="max-w-xl text-lg leading-relaxed text-mute text-pretty md:text-xl">
             I build fast, accessible React products for real customers — and the tools that make my team faster.
-            <span className="text-paper"> 9+ years, two shipped macOS apps, one obsession with craft.</span>
+            <span className="text-paper"> 9+ years, four shipped macOS apps, one obsession with craft.</span>
           </p>
           <div className="flex flex-wrap gap-3 md:justify-end">
             <button

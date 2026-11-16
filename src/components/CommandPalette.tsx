@@ -33,6 +33,8 @@ function Palette({ open, onClose, onRecruiter }: { open: boolean; onClose: () =>
       ...profile.socials.map((s) => ({ label: `Open ${s.label}`, hint: s.handle, run: () => window.open(s.href, '_blank') })),
       { label: 'Open WorkPilot website', hint: 'link', run: () => window.open(flagships.workpilot.links[0].href, '_blank') },
       { label: 'Open AgentBoy website', hint: 'link', run: () => window.open(flagships.agentboy.links[0].href, '_blank') },
+      { label: 'Open wk website', hint: 'link', run: () => window.open(flagships.wk.links[0].href, '_blank') },
+      { label: 'Open RentPin website', hint: 'link', run: () => window.open(flagships.rentpin.links[0].href, '_blank') },
     ],
     [onRecruiter],
   )

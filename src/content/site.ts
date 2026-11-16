@@ -11,23 +11,23 @@ export const profile = {
   stackLine: 'React · TypeScript · Next.js',
   location: 'Dhaka, Bangladesh',
   timezone: 'Asia/Dhaka',
-  openTo: 'Open to remote (EU / US) and on-site roles',
+  openTo: 'Open to remote roles worldwide, or remote / on-site in Bangladesh',
   email: 'devrashed01@gmail.com',
   phone: '+880 1616 021140',
   cvUrl: `${import.meta.env.BASE_URL}Eahea-Ratan-CV.pdf`,
   socials: [
     { label: 'GitHub', handle: 'devrashed01', href: 'https://github.com/devrashed01' },
-    { label: 'LinkedIn', handle: 'rashadul-islam12345', href: 'https://www.linkedin.com/in/rashadul-islam12345' },
+    { label: 'LinkedIn', handle: 'in/eahearatan', href: 'https://www.linkedin.com/in/eahearatan' },
     { label: 'ThemeForest', handle: 'codexfusion', href: 'https://themeforest.net/user/codexfusion' },
   ],
   summary:
-    'Frontend engineer with 9+ years building production web apps in React, Next.js and TypeScript. Currently Software Engineer II at Strativ, shipping booking and admin products for European clients. I lead features from API contract to release, review code, mentor developers, and build the internal tools and AI-assisted workflows that take repetitive work off the whole team.',
+    'Frontend engineer with 9+ years building production web apps in React, Next.js and TypeScript. Currently Software Engineer II at Strativ AB, building a multi-tenant booking SaaS used by operators across Europe. I lead features from API contract to release, review code, mentor developers, and build the internal tools and AI-assisted workflows that take repetitive work off the whole team.',
 }
 
 export const stats = [
   { value: 9, suffix: '+', label: 'years shipping production frontends' },
   { value: 830, suffix: '+', label: 'commits on a live multi-tenant booking SaaS since 2025' },
-  { value: 56, suffix: 'k', label: 'lines of native Swift across two macOS apps I ship solo' },
+  { value: 4, suffix: '', label: 'native macOS apps I build and ship solo' },
   { value: 325, suffix: '+', label: 'sales of my ThemeForest template, rated 5.0' },
 ]
 
@@ -47,19 +47,20 @@ export const career: Role[] = [
   {
     hash: 'a9f3c21',
     title: 'Software Engineer II (Frontend)',
-    company: 'Strativ',
-    place: 'Dhaka · Strativ AB, Sweden',
+    company: 'Strativ AB',
+    place: 'Dhaka · team in Sweden',
     start: 'May 2024',
     end: 'Present',
     year: 2024,
     tags: ['React', 'TypeScript', 'React Query', 'Ant Design', 'Lead', 'AI tooling'],
     points: [
-      'Lead features end to end — API contract to release — across customer-facing booking products: admin dashboard, embeddable booking widget and tour customer portal.',
+      'Lead features end to end — API contract to release — across a multi-tenant tour & transport booking SaaS: admin dashboard, embeddable booking widget and tour customer portal (830+ commits).',
       'Shipped the Gift Card Widget end to end and extended waitlist booking logic across the admin app and booking widget.',
-      'Own frontend architecture decisions, review pull requests, and mentor and onboard new developers.',
+      'Built timetable and shuttle-transfer modules against the real API, with PDF export and import.',
       'Built and maintain a reusable component library; improved Core Web Vitals and fixed WCAG issues on customer-facing pages.',
-      'Built a Timetables page from Figma against a mock API so UI work never waited on the backend; traced and fixed a Sentry-flagged production RangeError in the customer portal.',
-      'Rolled out AI-assisted development across projects: agent rule files, a codebase knowledge graph, an LLM output-filtering CLI, a pre-commit AI code-review hook, and standups generated automatically from Jira data.',
+      'Traced and fixed a Sentry-flagged production RangeError in the customer portal; built UI against mock APIs so frontend work never waited on the backend.',
+      'Own frontend architecture decisions, review pull requests, and mentor and onboard new developers.',
+      'Rolled out AI-assisted development across projects: agent rule files, a codebase knowledge graph, an AI pre-commit code-review hook and standups generated automatically from Jira.',
     ],
   },
   {
@@ -67,7 +68,7 @@ export const career: Role[] = [
     title: 'Frontend Software Engineer',
     company: 'NexusLab',
     place: 'Mirpur DOHS, Dhaka',
-    start: '2022',
+    start: 'Feb 2022',
     end: 'Apr 2024',
     year: 2022,
     tags: ['Next.js', 'Web3', 'Material UI', 'Tailwind'],
@@ -79,10 +80,10 @@ export const career: Role[] = [
   {
     hash: 'f2e1b08',
     title: 'Freelance Frontend Developer',
-    company: 'Upwork & early-stage startup',
+    company: 'Upwork',
     place: 'Remote',
     start: 'Oct 2021',
-    end: '2022',
+    end: 'Jan 2022',
     year: 2021,
     tags: ['React', 'Freelance', 'Startup'],
     points: [
@@ -123,23 +124,23 @@ export const career: Role[] = [
   {
     hash: '1n1t000',
     title: 'Frontend Developer',
-    company: 'ByteCode (digital marketing)',
+    company: 'Bytecode Digital Marketing Firm',
     place: 'Gulshan-1, Dhaka',
     start: 'May 2017',
     end: 'Nov 2017',
     year: 2017,
     tags: ['First commit'],
-    points: ['Built responsive marketing websites and landing pages — where it all started.'],
+    points: ['Built responsive marketing websites and landing pages for clients of a digital marketing agency — where it all started.'],
   },
 ]
 
 export const education = [
-  { degree: 'BSc in Computer Science & Engineering', school: 'World University of Bangladesh', when: '2023 – Present' },
-  { degree: 'Diploma in Computer Engineering', school: 'Saic Institute of Management & Technology', when: '2017' },
+  { degree: 'BSc in Computer Science & Engineering (final year, thesis on AI traffic control)', school: 'World University of Bangladesh', when: 'Apr 2023 – Present' },
+  { degree: 'Diploma in Computer Engineering', school: 'Saic Institute of Management & Technology', when: '2012 – 2017' },
 ]
 
 export const skills: { group: string; items: string[] }[] = [
-  { group: 'Languages', items: ['TypeScript', 'JavaScript (ES2023)', 'HTML5', 'CSS3', 'Swift'] },
+  { group: 'Languages', items: ['TypeScript', 'JavaScript (ES2023)', 'HTML5', 'CSS3', 'Swift', 'Go'] },
   {
     group: 'Frontend',
     items: ['React', 'Next.js (App Router, RSC)', 'TanStack Query', 'Redux', 'Zustand', 'React Hook Form', 'Zod', 'Ant Design', 'Material UI', 'Tailwind CSS', 'Vite'],
@@ -213,6 +214,59 @@ export const flagships = {
       { label: 'Releases', href: 'https://github.com/devrashed01/agentboy-releases' },
     ],
   },
+  wk: {
+    name: 'wk',
+    tagline: 'Every branch and Claude session, one keystroke away.',
+    kind: 'macOS app + CLI · open source',
+    year: '2026',
+    stack: ['Go', 'SwiftUI', 'FSEvents', 'NDJSON', 'cmux', 'Claude Code', 'GitHub / Bitbucket / Jira APIs', 'Homebrew'],
+    blurb:
+      'A menu-bar switcher for repos, branches, git worktrees and the Claude Code session behind each. With five branches, three repos and a dozen Claude sessions on the go, press ⌥Space, type a ticket or branch, hit ↵ — and you are back in that task with its Claude session, dev server and git pane, exactly where you left it.',
+    facts: [
+      { k: '8.5k', v: 'lines of Go core' },
+      { k: '6.4k', v: 'lines of SwiftUI' },
+      { k: '~40 MB', v: 'idle, no polling' },
+      { k: 'MIT', v: 'curl or Homebrew install' },
+    ],
+    details: [
+      'One worktree per task: .env files copied, dependencies installed, and a server | claude | git layout opened in cmux.',
+      'Finds every Claude session across repos and shows its size and rough resume cost in tokens before you open it.',
+      'PR state and checks from GitHub and Bitbucket, Jira status per branch, and alerts when checks fail or a PR merges.',
+      'Safe cleanup of merged branches (squash merges included), gone remotes and orphaned sessions. Unpushed work needs the branch name typed to delete.',
+      'Go core does the work; the SwiftUI app is a thin client over NDJSON. Every action is also in the CLI with --json output.',
+      'Ships with its own site, an 80-second tour video, a checksum-verified install script and a Homebrew tap.',
+    ],
+    links: [
+      { label: 'Website', href: 'https://devrashed01.github.io/wk/' },
+      { label: 'Code', href: 'https://github.com/devrashed01/wk' },
+    ],
+  },
+  rentpin: {
+    name: 'RentPin',
+    tagline: 'Never lose a house again.',
+    kind: 'iPhone & Android app',
+    year: '2026',
+    stack: ['Swift', 'SwiftUI', 'Apple Vision', 'Kotlin', 'ML Kit', 'OpenStreetMap / OpenFreeMap'],
+    blurb:
+      'A private map of the to-let gates you photograph while house hunting on foot. In Dhaka you snap signs on gates, then can’t remember which house was where — RentPin turns those photos into pins and reads the phone number off the sign for you.',
+    facts: [
+      { k: '2', v: 'native apps: iPhone + Android' },
+      { k: '9k', v: 'lines of Swift + Kotlin' },
+      { k: '1 tap', v: 'to save a gate' },
+      { k: '0', v: 'accounts or tracking' },
+    ],
+    details: [
+      'One tap at the gate saves the photo with its location; on-device text recognition (Vision on iPhone, ML Kit on Android) reads the number.',
+      'Track status, rent, service charge, rooms and features like line gas, lift or parking; call or get directions in one tap.',
+      'Share one house or many to a family group chat as picture cards with photos, details and map links.',
+      'Import old photos and they land on the map from their saved location.',
+      'Both apps follow the same design rules and share one backup format. The Android map uses OpenFreeMap, so no Google account or API key.',
+    ],
+    links: [
+      { label: 'Website', href: 'https://devrashed01.github.io/rentpin/' },
+      { label: 'Android download', href: 'https://github.com/devrashed01/rentpin/releases' },
+    ],
+  },
 }
 
 export const projects: Project[] = [
@@ -227,6 +281,86 @@ export const projects: Project[] = [
       '560+ commits on the admin frontend and 270+ on the embeddable booking widget.',
       'Timetable and shuttle-transfer modules wired to the real API, with PDF export and import.',
       'Gift Card Widget shipped end to end; waitlist logic extended across admin and widget.',
+    ],
+  },
+  {
+    slug: 'mission-mirpur',
+    name: 'Mission Mirpur',
+    kind: 'Browser game · 3D',
+    year: '2026',
+    stack: ['Three.js', 'Rapier physics', 'Vite', 'Node.js', 'WebSockets', 'OpenStreetMap'],
+    blurb: 'An arcade driving game set in a stylised Mirpur, Dhaka. Drive a jeep through real streets, knock rickshaws off the road and set off chain reactions.',
+    details: [
+      'About 2.4 × 3.2 km of real Mirpur 10–12 and Pallabi built from OpenStreetMap: roads, building shapes, lakes and the MRT-6 viaduct with its stations.',
+      'Missions and free roam, live left-hand traffic, pedestrians, and auto graphics quality that steps down when the frame rate drops.',
+      'Online multiplayer through a small Node relay on Render. 240+ commits, ~20k lines of JavaScript.',
+    ],
+  },
+  {
+    slug: 'reviewready',
+    name: 'ReviewReady',
+    kind: 'Native macOS app · AI',
+    year: '2026',
+    stack: ['SwiftUI', 'Claude Code CLI', 'Bitbucket API', 'git worktrees'],
+    blurb: 'Makes every pull request easier to review. Authors get a pre-flight check before shipping; reviewers get findings, a guided tour of the diff and inline threads.',
+    details: [
+      'AI runs through the local Claude Code CLI, so there is no API key: it drafts commit messages, PR descriptions and review replies.',
+      'Runs a repo’s own Claude Code skills read-only on a branch or PR in a temporary worktree, and merges their findings in.',
+    ],
+  },
+  {
+    slug: 'penfight',
+    name: 'Pen Fight',
+    kind: 'Multiplayer web game · PWA',
+    year: '2026',
+    stack: ['TypeScript', 'Rapier2D (WASM)', 'PixiJS', 'Colyseus', 'pnpm monorepo'],
+    blurb: 'The school-desk game, for the web: flick your pen, knock the others off the table, be the last pen standing.',
+    details: [
+      'Deterministic physics core shared by browser and server; offline vs AI (three levels), pass & play, and online 1v1 by room code.',
+      'LAN mode prints a QR code so colleagues on the same Wi-Fi can join with no accounts. Reconnects and forfeits handled.',
+    ],
+  },
+  {
+    slug: 'parar-bazar',
+    name: 'Parar Bazar',
+    kind: 'Web app · e-commerce',
+    year: '2026',
+    stack: ['React', 'Vite', 'Supabase', 'Leaflet', 'OpenStreetMap'],
+    blurb: 'A mobile-first neighbourhood grocery shop: compare four shops, or just write or photograph your bazar list, pick a slot and pay on delivery.',
+    details: [
+      'Search in Bangla, English and Banglish (“peyaj” finds পেঁয়াজ), one-tap reorder, price-drop badges and recipes that scale by people.',
+      'Supabase for catalog, orders, admin auth and photos; runs on sample data with WhatsApp ordering when no keys are set.',
+    ],
+  },
+  {
+    slug: 'inputlock',
+    name: 'InputLock',
+    kind: 'macOS utility · open source',
+    year: '2026',
+    stack: ['Swift', 'CGEventTap', 'LocalAuthentication', 'IOKit'],
+    blurb: 'A stealth keyboard and mouse lock for macOS. ⌃⌥⌘L and the screen keeps playing, but input does nothing until you unlock with Touch ID or your password.',
+    details: ['Blocks hot corners, gestures and media keys; keeps the display awake; a watchdog re-arms the event tap. One tiny binary, no network. MIT.'],
+    links: [{ label: 'Code', href: 'https://github.com/devrashed01/InputLock' }],
+  },
+  {
+    slug: 'takarhisab',
+    name: 'Takar Hisab',
+    kind: 'iOS app · personal finance',
+    year: '2026',
+    stack: ['Swift', 'SwiftUI', 'XcodeGen'],
+    blurb: 'My personal money app: bank accounts, bKash/Nagad wallets, investments, loans and daily spending in taka, in a glassy “Aurora” design.',
+    details: ['Built for my own daily use, so I always know where the money goes.'],
+  },
+  {
+    slug: 'companion',
+    name: 'Companion',
+    kind: 'iOS app · on-device AI',
+    year: '2026',
+    stack: ['SwiftUI', 'Apple Foundation Models', 'UserNotifications', 'CoreLocation'],
+    blurb: 'A calm, private life companion: reminders for Salah, meals, routines and plans, answered with Done / Later / Skip — and it learns from your answers.',
+    details: [
+      'Plans reminders from location, prayer times and weather; on-device AI with a rule-based fallback.',
+      'Everything it has learned is listed in Settings and every change can be undone. No account, no server.',
     ],
   },
   {
@@ -314,6 +448,15 @@ export const projects: Project[] = [
     details: ['Small, sharp utility — part of a habit of building the tools I wish existed.'],
   },
   {
+    slug: 'ios-refresh',
+    name: 'ios-refresh',
+    kind: 'macOS automation',
+    year: '2026',
+    stack: ['Shell', 'launchd', 'xcodebuild', 'devicectl'],
+    blurb: 'Free Apple ID apps stop opening after 7 days. This launch agent checks hourly and rebuilds and reinstalls my iPhone apps before they expire, keeping their data.',
+    details: ['Notifies on renewals, failed builds, or when the phone is out of reach close to expiry.'],
+  },
+  {
     slug: 'rokstar',
     name: 'Rokstar',
     kind: 'ThemeForest template',
@@ -327,7 +470,7 @@ export const projects: Project[] = [
 
 export const achievements = [
   { k: '325+', title: 'sales, 5.0 rating', body: 'Rokstar sold on ThemeForest in my first year as an author — real buyers, real support tickets.' },
-  { k: '2', title: 'native macOS apps shipped solo', body: 'WorkPilot and AgentBoy: landing sites, release pipelines, self-updaters, in daily use.' },
+  { k: '4', title: 'native macOS apps shipped solo', body: 'WorkPilot, AgentBoy, wk and InputLock: landing sites, release pipelines and installers, in daily use. Plus RentPin on iPhone and Android, and two browser games.' },
   { k: 'Lead', title: 'ran a frontend team', body: 'Led and mentored developers at ItechSoft; today I review PRs and onboard engineers at Strativ.' },
   { k: 'AI', title: 'rolled out AI-assisted dev', body: 'Agent rules, a codebase knowledge graph, AI pre-commit review and auto standups — across a whole team.' },
 ]
@@ -339,8 +482,8 @@ export const requirements: { key: string; label: string; evidence: string[] }[] 
   { key: 'lead', label: 'Tech lead / mentoring', evidence: ['Led a frontend team at ItechSoft (2018–2021).', 'Owns architecture decisions, PR reviews and onboarding at Strativ.'] },
   { key: 'perf', label: 'Performance & a11y', evidence: ['Improved Core Web Vitals and fixed WCAG issues on customer-facing pages.', 'This site: instanced WebGL, reduced-motion fallbacks, keyboard-first.'] },
   { key: 'remote', label: 'Remote / async', evidence: ['Works async daily with a team in Sweden.', 'Freelanced for international clients on Upwork and PeoplePerHour.'] },
-  { key: 'product', label: 'Product ownership', evidence: ['Designed, built, released and supports WorkPilot and AgentBoy end to end.', 'Ran a ThemeForest product with 325+ customers.'] },
-  { key: 'ai', label: 'AI / LLM tooling', evidence: ['Claude-powered features in WorkPilot; AgentBoy integrates Claude Code hooks.', 'Rolled out AI-assisted workflows across a team.'] },
-  { key: 'fullstack', label: 'Full-stack range', evidence: ['Node/Express + Prisma, Django REST, Go + Postgres APIs.', 'Swift/SwiftUI native apps and Python computer vision.'] },
+  { key: 'product', label: 'Product ownership', evidence: ['Designed, built, released and supports WorkPilot, AgentBoy, wk and RentPin end to end.', 'Ran a ThemeForest product with 325+ customers.'] },
+  { key: 'ai', label: 'AI / LLM tooling', evidence: ['Claude-powered features in WorkPilot; AgentBoy and wk are built around Claude Code sessions.', 'Rolled out AI-assisted workflows across a team.'] },
+  { key: 'fullstack', label: 'Full-stack range', evidence: ['Node/Express + Prisma, Django REST, Go + Postgres APIs.', 'Swift/SwiftUI and Kotlin native apps, Go CLIs and Python computer vision.'] },
   { key: 'testing', label: 'Testing culture', evidence: ['Jest, Vitest, Testing Library, Playwright, Cypress, Storybook.', '22-test pytest suite on the CV thesis; 60fps UI film tests in AgentBoy.'] },
 ]

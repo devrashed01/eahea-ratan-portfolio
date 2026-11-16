@@ -93,14 +93,14 @@ export function RecruiterBrief({ onExit }: { onExit: () => void }) {
         <section className="grid gap-8 border-b border-ink/15 py-8 md:grid-cols-[160px_1fr]">
           <h2 className="font-mono text-xs tracking-wider text-ink/50 uppercase">Built & shipped</h2>
           <ul className="grid gap-4 sm:grid-cols-2">
-            {[flagships.workpilot, flagships.agentboy].map((p) => (
+            {Object.values(flagships).map((p) => (
               <li key={p.name}>
                 <a href={p.links[0].href} className="font-medium underline">{p.name}</a>
                 <span className="text-sm text-ink/60"> — {p.kind}</span>
                 <p className="text-sm text-ink/70 text-pretty">{p.blurb.split('. ')[0]}.</p>
               </li>
             ))}
-            {projects.slice(0, 6).map((p) => (
+            {projects.slice(0, 8).map((p) => (
               <li key={p.slug}>
                 <span className="font-medium">{p.name}</span>
                 <span className="text-sm text-ink/60"> — {p.kind}</span>

@@ -5,6 +5,8 @@ import { flagships, projects } from '@/content/site'
 import { Reveal, SectionHead } from './Reveal'
 import { WorkPilotDemo } from './WorkPilotDemo'
 import { AgentBoyPill } from './AgentBoyPill'
+import { WkDemo } from './WkDemo'
+import { RentPinDemo } from './RentPinDemo'
 
 type Flagship = (typeof flagships)[keyof typeof flagships]
 
@@ -133,11 +135,13 @@ export function Work() {
             not just tickets I close.
           </>
         }
-        intro="Two native macOS apps I designed, built and release on my own — both interactive below — followed by an index of production, client and side work."
+        intro="Four products I designed, built and release on my own: three native macOS tools and a phone app, each interactive below. Then an index of production, client and side work."
       />
 
       <FlagshipCase p={flagships.workpilot} no="A" demo={<WorkPilotDemo />} />
       <FlagshipCase p={flagships.agentboy} no="B" demo={<AgentBoyPill />} flip />
+      <FlagshipCase p={flagships.wk} no="C" demo={<WkDemo />} />
+      <FlagshipCase p={flagships.rentpin} no="D" demo={<RentPinDemo />} flip />
 
       <Reveal className="mt-16">
         <div className="mb-4 flex items-baseline justify-between">
